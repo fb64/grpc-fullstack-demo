@@ -8,7 +8,7 @@ COPY src src
 RUN ./gradlew --no-daemon nativeCompile
 
 # grpc_health_probe calls the standard gRPC health service, for container health checks.
-FROM alpine:3.22 AS health-probe
+FROM alpine:3.25 AS health-probe
 ARG TARGETARCH=amd64
 ARG GRPC_HEALTH_PROBE_VERSION=v0.4.62
 ADD https://github.com/grpc-ecosystem/grpc-health-probe/releases/download/${GRPC_HEALTH_PROBE_VERSION}/grpc_health_probe-linux-${TARGETARCH} /grpc_health_probe

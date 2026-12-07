@@ -1,11 +1,11 @@
 [tools]
 java = "graalvm-community-25.0.2"
 go = "1.27.4"
-node = "26.13.1"
-buf = "1.75.0"
+node = "26.14.0"
+buf = "1.76.0"
 # iOS: Xcode provides Swift on macOS; on Linux, mise provides it to build and test NewsKit.
-swift = { version = "6.4.2", os = ["linux"] }
-"aqua:yonaskolb/XcodeGen" = { version = "2.46.0", os = ["macos"] }
+swift = { version = "6.4.3", os = ["linux"] }
+"aqua:yonaskolb/XcodeGen" = { version = "2.49.0", os = ["macos"] }
 
 [tasks."proto:lint"]
 description = "Lint and check formatting of the proto files"

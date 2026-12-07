@@ -52,6 +52,12 @@
       "matchManagers": ["mise"],
       "matchDepNames": ["java"],
       "enabled": false
+    },
+    {
+      "description": "Stay on TypeScript 6 until svelte-check supports TypeScript 7",
+      "matchFileNames": ["web/**"],
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7"
     }
   ]
 }

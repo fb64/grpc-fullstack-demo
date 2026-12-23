@@ -13,7 +13,7 @@
   "dependencies": {
     "@hono/node-server": "2.1.11",
     "grpc-web-middleware": "1.0.0",
-    "hono": "4.13.23"
+    "hono": "4.13.26"
   },
   "devDependencies": {
     "@bufbuild/protobuf": "2.17.0",
